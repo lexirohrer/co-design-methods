@@ -1,0 +1,203 @@
+[
+  {
+    "id": 1,
+    "slug": "interview",
+    "title": "Interview",
+    "phase": "inspiration",
+    "question": "what-is",
+    "timeConstraint": "medium",
+    "description": "Conduct one-on-one conversations to understand people's experiences, motivations, and perspectives. Interviews help you uncover insights that surveys and data alone cannot reveal.",
+    "fullContent": "Interviews are one-on-one conversations designed to understand people's experiences, motivations, and perspectives. They help you uncover insights that surveys and data alone cannot reveal.\n\n## When to Use\n\nUse interviews when you need to understand the 'why' behind people's behaviors, not just the 'what'. They're particularly valuable at the beginning of a project when you're trying to understand the problem space.\n\n## How to Conduct\n\n1. Prepare open-ended questions that encourage storytelling\n2. Create a comfortable environment for conversation\n3. Listen actively and follow interesting threads\n4. Ask 'why' to dig deeper into motivations\n5. Document insights immediately after\n\n## Tips\n\n- Build rapport before diving into questions\n- Let silence happen—it often leads to deeper insights\n- Pay attention to body language and emotions\n- Follow up on unexpected responses"
+  },
+  {
+    "id": 2,
+    "slug": "immersion",
+    "title": "Immersion",
+    "phase": "inspiration",
+    "question": "what-is",
+    "timeConstraint": "long",
+    "description": "Experience the context firsthand. Spend time in the environment where your design will be used to understand the real-world conditions and constraints.",
+    "fullContent": "Immersion involves experiencing the context firsthand by spending time in the environment where your design will be used. This helps you understand real-world conditions and constraints that you might miss from a distance.\n\n## When to Use\n\nUse immersion when you need to understand the physical, social, and cultural context of your users. It's especially valuable when designing for contexts different from your own.\n\n## How to Conduct\n\n1. Identify key locations and situations to observe\n2. Spend extended time in the environment\n3. Participate in daily activities when possible\n4. Document observations through notes, photos, and sketches\n5. Reflect on your experiences and insights\n\n## Tips\n\n- Be respectful and ask permission when appropriate\n- Keep an open mind and avoid assumptions\n- Notice details others might overlook\n- Consider multiple perspectives"
+  },
+  {
+    "id": 3,
+    "slug": "extreme-users",
+    "title": "Extreme Users",
+    "phase": "inspiration",
+    "question": "what-is",
+    "timeConstraint": "medium",
+    "description": "Talk to people who represent the extremes of your user spectrum. Their needs and behaviors can reveal insights about the broader population.",
+    "fullContent": "Extreme users are people who represent the extremes of your user spectrum—those who use your product or service most or least, or in the most unusual ways. Their needs and behaviors can reveal insights about the broader population.\n\n## When to Use\n\nUse extreme users when you want to push the boundaries of your thinking and uncover needs that might not be obvious in your typical user base.\n\n## How to Conduct\n\n1. Identify what 'extreme' means for your context\n2. Find people who fit these extremes\n3. Interview and observe them\n4. Look for patterns and insights\n5. Consider how these insights apply to all users\n\n## Tips\n\n- Don't dismiss extreme users as outliers\n- Look for the underlying needs they reveal\n- Consider accessibility and inclusion\n- Extreme users often have the most innovative workarounds"
+  },
+  {
+    "id": 4,
+    "slug": "journey-mapping",
+    "title": "Journey Mapping",
+    "phase": "inspiration",
+    "question": "what-is",
+    "timeConstraint": "medium",
+    "description": "Visualize the user's experience over time. Map out each touchpoint and interaction to identify pain points and opportunities for improvement.",
+    "fullContent": "Journey mapping visualizes the user's experience over time, mapping out each touchpoint and interaction. This helps identify pain points and opportunities for improvement.\n\n## When to Use\n\nUse journey mapping when you need to understand the complete user experience across multiple touchpoints and over time.\n\n## How to Conduct\n\n1. Define the journey scope and persona\n2. List all touchpoints and interactions\n3. Map emotions and pain points at each stage\n4. Identify opportunities for improvement\n5. Share and iterate with your team\n\n## Tips\n\n- Include both digital and physical touchpoints\n- Consider emotional highs and lows\n- Involve users in creating the map\n- Keep it visual and easy to understand"
+  },
+  {
+    "id": 5,
+    "slug": "storytelling",
+    "title": "Storytelling",
+    "phase": "inspiration",
+    "question": "what-is",
+    "timeConstraint": "short",
+    "description": "Use narratives to communicate insights and bring user experiences to life. Stories help teams understand and remember the human context behind the data.",
+    "fullContent": "Storytelling uses narratives to communicate insights and bring user experiences to life. Stories help teams understand and remember the human context behind the data.\n\n## When to Use\n\nUse storytelling when you need to communicate insights in a memorable and engaging way, especially when presenting to stakeholders or building empathy within your team.\n\n## How to Conduct\n\n1. Identify key insights from your research\n2. Find the human story behind the data\n3. Structure your story with a clear arc\n4. Use specific details and examples\n5. Practice and refine your delivery\n\n## Tips\n\n- Start with the person, not the problem\n- Use concrete details, not abstractions\n- Show, don't tell\n- Make it relatable and memorable"
+  },
+  {
+    "id": 6,
+    "slug": "brainstorming",
+    "title": "Brainstorming",
+    "phase": "ideation",
+    "question": "what-if",
+    "timeConstraint": "short",
+    "description": "Generate a wide range of ideas quickly. Create a judgment-free space where quantity matters more than quality, and build on each other's ideas.",
+    "fullContent": "Brainstorming is a method for generating a wide range of ideas quickly. The goal is to create a judgment-free space where quantity matters more than quality, and participants build on each other's ideas.\n\n## When to Use\n\nUse brainstorming when you need to generate many ideas quickly, especially at the beginning of the ideation phase when you're exploring possibilities.\n\n## How to Conduct\n\n1. Set clear rules: defer judgment, encourage wild ideas, build on others' ideas\n2. Define the challenge or question\n3. Set a time limit\n4. Generate as many ideas as possible\n5. Capture everything without filtering\n6. Review and organize ideas afterward\n\n## Tips\n\n- Start with individual idea generation before group sharing\n- Use prompts and constraints to spark creativity\n- Create a safe space for all ideas\n- Build on ideas with 'yes, and...' thinking"
+  },
+  {
+    "id": 7,
+    "slug": "mind-mapping",
+    "title": "Mind Mapping",
+    "phase": "ideation",
+    "question": "what-if",
+    "timeConstraint": "short",
+    "description": "Visually organize ideas and their relationships. Start with a central concept and branch out to explore connections and possibilities.",
+    "fullContent": "Mind mapping visually organizes ideas and their relationships. You start with a central concept and branch out to explore connections and possibilities.\n\n## When to Use\n\nUse mind mapping when you need to organize and explore relationships between ideas, especially when you have many concepts to connect.\n\n## How to Conduct\n\n1. Start with a central concept in the middle\n2. Create branches for main categories\n3. Add sub-branches for related ideas\n4. Use colors and images to enhance memory\n5. Look for connections between branches\n\n## Tips\n\n- Use one word or short phrases per branch\n- Make it visual and colorful\n- Don't worry about structure initially\n- Review and reorganize as needed"
+  },
+  {
+    "id": 8,
+    "slug": "rapid-prototyping",
+    "title": "Rapid Prototyping",
+    "phase": "ideation",
+    "question": "what-if",
+    "timeConstraint": "short",
+    "description": "Build quick, low-fidelity versions of ideas to test and learn. Prototypes can be made from paper, cardboard, or digital tools—the goal is speed, not perfection.",
+    "fullContent": "Rapid prototyping involves building quick, low-fidelity versions of ideas to test and learn. Prototypes can be made from paper, cardboard, or digital tools—the goal is speed, not perfection.\n\n## When to Use\n\nUse rapid prototyping when you want to quickly test whether an idea is worth pursuing further, especially early in the ideation phase.\n\n## How to Conduct\n\n1. Choose the simplest materials available\n2. Focus on one key aspect to test\n3. Build quickly—aim for minutes, not hours\n4. Test with users immediately\n5. Iterate based on feedback\n\n## Tips\n\n- Perfection is the enemy—embrace rough prototypes\n- Test one thing at a time\n- Use whatever materials are at hand\n- The goal is learning, not a polished product"
+  },
+  {
+    "id": 9,
+    "slug": "co-creation",
+    "title": "Co-Creation",
+    "phase": "ideation",
+    "question": "what-if",
+    "timeConstraint": "medium",
+    "description": "Invite users to participate in the design process. Work together to generate ideas and solutions that reflect their needs and expertise.",
+    "fullContent": "Co-creation invites users to participate in the design process. You work together to generate ideas and solutions that reflect their needs and expertise.\n\n## When to Use\n\nUse co-creation when you want to leverage users' expertise and ensure solutions truly meet their needs, especially for complex or context-specific challenges.\n\n## How to Conduct\n\n1. Identify key stakeholders and users\n2. Create a collaborative environment\n3. Provide tools and materials for ideation\n4. Facilitate the session to ensure all voices are heard\n5. Synthesize and build on the ideas generated\n\n## Tips\n\n- Set clear expectations and goals\n- Create a safe space for all participants\n- Value all contributions equally\n- Follow up on ideas generated"
+  },
+  {
+    "id": 10,
+    "slug": "role-playing",
+    "title": "Role Playing",
+    "phase": "ideation",
+    "question": "what-if",
+    "timeConstraint": "short",
+    "description": "Act out scenarios to explore different perspectives and test ideas in a safe environment. Role playing helps teams empathize and identify potential issues.",
+    "fullContent": "Role playing involves acting out scenarios to explore different perspectives and test ideas in a safe environment. It helps teams empathize and identify potential issues.\n\n## When to Use\n\nUse role playing when you want to explore how different people might experience a solution, especially when testing service interactions or user flows.\n\n## How to Conduct\n\n1. Define the scenario and roles\n2. Assign or let people choose roles\n3. Act out the scenario\n4. Observe and take notes\n5. Debrief and discuss insights\n\n## Tips\n\n- Make it fun and low-pressure\n- Encourage people to stay in character\n- Focus on the experience, not performance\n- Capture insights immediately"
+  },
+  {
+    "id": 11,
+    "slug": "prototyping",
+    "title": "Prototyping",
+    "phase": "implementation",
+    "question": "what-wows",
+    "timeConstraint": "medium",
+    "description": "Create tangible representations of your ideas to test with users. Prototypes help you learn what resonates and what needs refinement.",
+    "fullContent": "Prototyping involves creating tangible representations of your ideas to test with users. Prototypes help you learn what resonates and what needs refinement.\n\n## When to Use\n\nUse prototyping when you have ideas you want to test with users, especially when moving from ideation to implementation.\n\n## How to Conduct\n\n1. Choose the right fidelity for your stage\n2. Focus on what you want to learn\n3. Build just enough to test\n4. Test with real users\n5. Iterate based on feedback\n\n## Tips\n\n- Start low-fidelity, increase as needed\n- Test early and often\n- Don't fall in love with your prototype\n- Focus on learning, not perfection"
+  },
+  {
+    "id": 12,
+    "slug": "user-testing",
+    "title": "User Testing",
+    "phase": "implementation",
+    "question": "what-wows",
+    "timeConstraint": "medium",
+    "description": "Observe people using your prototype in realistic conditions. Watch for what works, what doesn't, and what surprises you.",
+    "fullContent": "User testing involves observing people using your prototype in realistic conditions. Watch for what works, what doesn't, and what surprises you.\n\n## When to Use\n\nUse user testing when you have a prototype ready to test, especially when you want to understand how people actually interact with your solution.\n\n## How to Conduct\n\n1. Define what you want to learn\n2. Recruit representative users\n3. Create realistic scenarios\n4. Observe without interfering\n5. Ask follow-up questions\n6. Synthesize insights\n\n## Tips\n\n- Don't lead users—let them explore\n- Watch for non-verbal cues\n- Ask 'why' to understand behavior\n- Test with multiple users for patterns"
+  },
+  {
+    "id": 13,
+    "slug": "feedback-capture-grid",
+    "title": "Feedback Capture Grid",
+    "phase": "implementation",
+    "question": "what-wows",
+    "timeConstraint": "short",
+    "description": "Organize feedback into four categories: what worked, what didn't, questions, and ideas. This structure helps teams process and act on user input.",
+    "fullContent": "The Feedback Capture Grid organizes feedback into four categories: what worked, what didn't, questions, and ideas. This structure helps teams process and act on user input.\n\n## When to Use\n\nUse the feedback capture grid when you're collecting feedback from multiple sources and need to organize it systematically.\n\n## How to Conduct\n\n1. Create a grid with four quadrants\n2. Label: What worked, What didn't, Questions, Ideas\n3. Capture feedback in the appropriate quadrant\n4. Review and prioritize items\n5. Act on the feedback\n\n## Tips\n\n- Use sticky notes for easy organization\n- Be specific in your notes\n- Look for patterns across quadrants\n- Don't ignore the 'Questions' quadrant"
+  },
+  {
+    "id": 14,
+    "slug": "pilot",
+    "title": "Pilot",
+    "phase": "implementation",
+    "question": "what-works",
+    "timeConstraint": "long",
+    "description": "Test your solution with a small group before full-scale implementation. Pilots help you identify and fix issues before broader rollout.",
+    "fullContent": "A pilot tests your solution with a small group before full-scale implementation. Pilots help you identify and fix issues before broader rollout.\n\n## When to Use\n\nUse a pilot when you have a solution ready to test at a larger scale, but want to minimize risk before full implementation.\n\n## How to Conduct\n\n1. Define success metrics\n2. Select a representative pilot group\n3. Implement the solution\n4. Monitor and collect data\n5. Gather feedback\n6. Iterate and refine\n7. Decide on next steps\n\n## Tips\n\n- Choose a pilot group that represents your target users\n- Set clear expectations\n- Monitor closely but don't over-intervene\n- Be ready to pivot based on learnings"
+  },
+  {
+    "id": 15,
+    "slug": "live-prototyping",
+    "title": "Live Prototyping",
+    "phase": "implementation",
+    "question": "what-works",
+    "timeConstraint": "long",
+    "description": "Test your solution in the real world with real users. Live prototyping provides authentic feedback and reveals how solutions perform in context.",
+    "fullContent": "Live prototyping tests your solution in the real world with real users. It provides authentic feedback and reveals how solutions perform in context.\n\n## When to Use\n\nUse live prototyping when you want to test a solution in its actual context, especially for services or experiences that depend on real-world conditions.\n\n## How to Conduct\n\n1. Identify a real context to test in\n2. Prepare your prototype\n3. Launch and observe\n4. Collect feedback continuously\n5. Iterate in real-time if possible\n6. Document learnings\n\n## Tips\n\n- Start small and scale gradually\n- Be transparent with users\n- Have a plan for handling issues\n- Learn from both successes and failures"
+  },
+  {
+    "id": 16,
+    "slug": "roadmap",
+    "title": "Roadmap",
+    "phase": "implementation",
+    "question": "what-works",
+    "timeConstraint": "medium",
+    "description": "Plan the path from pilot to scale. Identify milestones, resources needed, and potential obstacles to guide implementation.",
+    "fullContent": "A roadmap plans the path from pilot to scale. It identifies milestones, resources needed, and potential obstacles to guide implementation.\n\n## When to Use\n\nUse a roadmap when you're ready to scale a solution that has been tested and validated, especially when coordinating multiple stakeholders.\n\n## How to Conduct\n\n1. Define the end goal\n2. Break down into milestones\n3. Identify resources needed\n4. Map dependencies\n5. Set timelines\n6. Identify risks and mitigation strategies\n7. Share and align with stakeholders\n\n## Tips\n\n- Be realistic about timelines\n- Build in buffer time\n- Review and update regularly\n- Keep it flexible—plans change"
+  },
+  {
+    "id": 17,
+    "slug": "observation",
+    "title": "Observation",
+    "phase": "inspiration",
+    "question": "what-is",
+    "timeConstraint": "medium",
+    "description": "Watch people in their natural environment. Observation reveals behaviors and needs that people might not articulate in interviews.",
+    "fullContent": "Observation involves watching people in their natural environment. It reveals behaviors and needs that people might not articulate in interviews.\n\n## When to Use\n\nUse observation when you want to understand what people actually do, not just what they say they do, especially in their natural context.\n\n## How to Conduct\n\n1. Identify what to observe\n2. Choose observation locations\n3. Observe without interfering\n4. Take detailed notes\n5. Look for patterns and anomalies\n6. Synthesize insights\n\n## Tips\n\n- Be unobtrusive but respectful\n- Focus on behaviors, not just words\n- Notice the environment and context\n- Look for what's not happening too"
+  },
+  {
+    "id": 18,
+    "slug": "analogous-inspiration",
+    "title": "Analogous Inspiration",
+    "phase": "ideation",
+    "question": "what-if",
+    "timeConstraint": "short",
+    "description": "Look to other industries, contexts, or cultures for inspiration. Analogous examples can spark new ideas and approaches.",
+    "fullContent": "Analogous inspiration looks to other industries, contexts, or cultures for inspiration. Analogous examples can spark new ideas and approaches.\n\n## When to Use\n\nUse analogous inspiration when you're stuck or want to break out of conventional thinking, especially during ideation.\n\n## How to Conduct\n\n1. Identify the core challenge or principle\n2. Find analogous situations in other contexts\n3. Study how they solve similar problems\n4. Extract principles and approaches\n5. Adapt to your context\n\n## Tips\n\n- Look beyond your industry\n- Consider nature and biology\n- Study different cultures\n- Focus on principles, not solutions"
+  },
+  {
+    "id": 19,
+    "slug": "storyboard",
+    "title": "Storyboard",
+    "phase": "ideation",
+    "question": "what-if",
+    "timeConstraint": "medium",
+    "description": "Visualize how a user would experience your solution through a sequence of images. Storyboards help teams align on the user journey.",
+    "fullContent": "Storyboarding visualizes how a user would experience your solution through a sequence of images. Storyboards help teams align on the user journey.\n\n## When to Use\n\nUse storyboarding when you want to visualize and communicate a user experience, especially when aligning a team on a concept.\n\n## How to Conduct\n\n1. Define the user and scenario\n2. Break down into key moments\n3. Sketch each moment\n4. Add captions and dialogue\n5. Review and refine\n6. Share with team and users\n\n## Tips\n\n- Keep sketches simple—focus on the story\n- Include emotions and context\n- Test the storyboard with users\n- Iterate based on feedback"
+  },
+  {
+    "id": 20,
+    "slug": "implementation-plan",
+    "title": "Implementation Plan",
+    "phase": "implementation",
+    "question": "what-works",
+    "timeConstraint": "medium",
+    "description": "Break down your solution into actionable steps. Define what needs to happen, who will do it, and when it will be completed.",
+    "fullContent": "An implementation plan breaks down your solution into actionable steps. It defines what needs to happen, who will do it, and when it will be completed.\n\n## When to Use\n\nUse an implementation plan when you're ready to execute a solution, especially when coordinating a team or multiple stakeholders.\n\n## How to Conduct\n\n1. Break down the solution into tasks\n2. Assign owners to each task\n3. Set deadlines and dependencies\n4. Identify resources needed\n5. Define success criteria\n6. Create a communication plan\n7. Review and update regularly\n\n## Tips\n\n- Be specific and actionable\n- Include buffer time\n- Define clear ownership\n- Review progress regularly"
+  }
+]
+
